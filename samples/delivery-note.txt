@@ -1,0 +1,8 @@
+Delivery Note: DN-500
+Job Reference: AC-1003
+Customer: Medway Foods Ltd
+Delivery Address: 14 High Street, Maidstone ME14 1JL
+Delivery Date: 2026-12-30
+Weight (kg): 1800
+Received By: J. Smith
+Signature: No
